@@ -1,0 +1,33 @@
+{
+  "title": "The Raven Remembered: From the Flow of Percepts to the Resonating Self",
+  "upload_type": "software",
+  "description": "<p>A simulation in R with a 3D film, the second companion film to the doctoral thesis <em>The Resonating Self</em>, on the Resonance Theory of Consciousness (RTC). It continues <em>The Flight of the Raven</em>. A percept that is let go leaves no picture, but a readiness: relations of phase that were held are taken up again more easily. The readinesses are drawn as Bergson's inverted cone. When the field is silent and a word is heard again, the past answers, and the flight forms anew. In someone with another past the same word evokes another flight.</p><p><strong>Watch the film in your browser:</strong> <a href=\"https://edwardhill15.github.io/raven-remembered/\">https://edwardhill15.github.io/raven-remembered/</a></p><p>The constants were chosen by hand. The simulation contains no neural, behavioural or clinical data. The programme was written with the assistance of an AI system (Claude, Anthropic). Programmes: MIT. Film, figures and texts: CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Hillenaar, Edward F.",
+      "orcid": "0000-0001-7369-1242"
+    }
+  ],
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "consciousness",
+    "Resonance Theory of Consciousness",
+    "memory",
+    "self",
+    "dreaming",
+    "Bergson",
+    "coupled oscillators",
+    "Kuramoto model",
+    "simulation",
+    "3D animation",
+    "R"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25693690",
+      "relation": "continues",
+      "resource_type": "software"
+    }
+  ]
+}

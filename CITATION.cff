@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this programme or film, please cite it as below."
+title: "The Raven Remembered: From the Flow of Percepts to the Resonating Self"
+type: software
+authors:
+  - family-names: Hillenaar
+    given-names: "Edward F."
+    orcid: "https://orcid.org/0000-0001-7369-1242"
+version: 1.0.0
+repository-code: "https://github.com/EdwardHill15/raven-remembered"
+url: "https://edwardhill15.github.io/raven-remembered/"
+license: MIT
+abstract: "A simulation in R with a 3D film: percepts leave readinesses, a word evokes a flight from the past, and the pattern that is handed on is the resonating self."
+keywords:
+  - consciousness
+  - Resonance Theory of Consciousness
+  - memory
+  - coupled oscillators
+  - R

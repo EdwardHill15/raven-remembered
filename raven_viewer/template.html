@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Raven Remembered</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#04070f;color:#f3ede2;overflow:hidden;font-family:"EB Garamond",Garamond,"Adobe Garamond Pro","Iowan Old Style",Georgia,serif}
+#stage{position:fixed;inset:0}#stage canvas{display:block}
+.shade{position:fixed;left:0;right:0;pointer-events:none}.shade.a{top:0;height:24%;background:linear-gradient(#04070fcc,#04070f00)}.shade.b{bottom:0;height:46%;background:linear-gradient(#04070f00,#04070fe0 78%)}
+#title{position:fixed;top:20px;left:28px;margin:0;font-size:17px;font-weight:400;letter-spacing:.01em;opacity:.88;max-width:calc(100% - 330px)}
+.views{position:fixed;top:14px;right:22px;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+button,select{font:inherit;font-size:15px;color:inherit;background:#0a1020a8;border:1px solid #ffffff2e;border-radius:4px;padding:5px 11px;cursor:pointer;min-height:32px}button:hover{border-color:#ffc27a}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffc27a;outline-offset:2px}button[aria-pressed=true]{background:#f3ede2;color:#10131c}select option{color:#111}
+#low{position:fixed;left:28px;right:28px;bottom:18px}
+#cap{max-width:620px;margin-bottom:16px;text-shadow:0 1px 10px #000a}#h{font-size:33px;line-height:1.1;margin:0 0 5px;font-weight:500}#p{font-size:18.5px;line-height:1.38;margin:0;opacity:.95}sub{font-size:.68em}
+#row{display:flex;gap:22px;align-items:flex-end}#tb{display:flex;gap:20px;font-variant-numeric:tabular-nums;white-space:nowrap}#tb div{line-height:1.1}#tb b{display:block;font-size:25px;font-weight:500;min-width:1.4em}#tb span{font-size:14px;opacity:.82}#tb[data-on=tau] .c{opacity:.35}
+#gr{flex:1;min-width:0}#trace{display:block;width:100%;height:58px}#seek{display:block;width:100%;margin:4px 0 0;accent-color:#ffc27a;height:16px}
+.key{display:flex;gap:16px;font-size:14px;margin-bottom:3px}.key i{display:inline-block;width:16px;height:2px;vertical-align:middle;margin-right:6px}
+.ctl{display:flex;gap:5px}
+#word{position:fixed;left:0;right:0;top:23%;text-align:center;font-size:54px;font-style:italic;opacity:0;pointer-events:none;text-shadow:0 2px 26px #04070f,0 0 60px #ffb45e66}
+.rec button,.rec select,.rec #seek{display:none}.rec #title{max-width:none}
+@media(max-width:820px){#title{position:fixed;top:12px;left:14px;right:14px;max-width:none;font-size:15px}.views{top:52px;left:14px;right:14px;justify-content:flex-start}#low{left:14px;right:14px;bottom:10px}#h{font-size:26px}#p{font-size:16.5px}#row{flex-wrap:wrap;gap:10px}#gr{order:-1;flex-basis:100%}#trace{height:44px}.views button,.ctl button,.ctl select{padding:4px 8px}}
+</style></head><body>
+<div id="stage"></div><div class="shade a"></div><div class="shade b"></div>
+<h1 id="title"></h1>
+<div class="views"><button id="b-film" data-m="film"></button><button id="b-con" data-m="con"></button><button id="b-cone" data-m="cone"></button><button id="b-mind" data-m="mind"></button></div>
+<div id="word" aria-live="polite"></div>
+<div id="low"><div id="cap"><h2 id="h"></h2><p id="p"></p></div>
+<div id="row"><div id="tb"><div><b id="who">1</b><span id="lw"></span></div><div><b id="tau">0</b><span>τ (percepts)</span></div><div><b id="d"></b><span>d</span></div><div class="c"><b id="tc"></b><span>t</span></div></div>
+<div id="gr"><div class="key"><span><i style="background:#a9d4ff"></i><span id="l1"></span></span><span><i style="background:#ff9d3c"></i><span id="l2"></span></span></div><canvas id="trace"></canvas><input id="seek" type="range" min="0" max="1000" step="1" value="0"></div>
+<div class="ctl"><button id="play"></button><select id="sp" aria-label="speed"><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select><button id="v"></button><button id="lang"></button><button id="fs" aria-label="fullscreen">⛶</button></div></div></div>
+<script>window.RTC=/*RTC_DATA*/;</script>
+<!-- 3D: three.js (MIT License, (c) three.js authors) -->
+<script>/*RTC_VIEWER*/</script>
+</body></html>
