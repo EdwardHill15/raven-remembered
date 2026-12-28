@@ -7,6 +7,8 @@ authors:
     given-names: "Edward F."
     orcid: "https://orcid.org/0000-0001-7369-1242"
 version: 1.0.0
+date-released: 2026-12-28
+doi: 10.5281/zenodo.25717942
 repository-code: "https://github.com/EdwardHill15/raven-remembered"
 url: "https://edwardhill15.github.io/raven-remembered/"
 license: MIT
