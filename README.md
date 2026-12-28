@@ -35,3 +35,5 @@ All constants were chosen by hand. The simulation contains no neural, behavioura
 Hillenaar, E. F. (2026). *The raven remembered: From the flow of percepts to the resonating self* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25717942
 
 This DOI always leads to the latest version. Each version also has a DOI of its own, which is given on Zenodo. See also `CITATION.cff`.
+
+The film is described in: Hillenaar, E. F. (2026). *From the flow of percepts to the resonating self: Memory, word, and dream in a process model of conscious experience* [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.25718227. Web edition: https://the-resonating-self.netlify.app/raven-remembered/
